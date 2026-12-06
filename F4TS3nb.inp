@@ -5,7 +5,7 @@
 end
 
 %neb
-  NEB_END_XYZFILE "fig4a_TS3_reactant_Zn.xyz"
+  NEB_END_XYZFILE "fig4a_TS3_reactant.xyz"
   NImages 8
 end
 
