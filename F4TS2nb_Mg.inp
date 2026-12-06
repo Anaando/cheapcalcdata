@@ -1,0 +1,16 @@
+! BLYP D4 def2-SVP NEB-TS
+
+%pal
+  nprocs 8
+end
+
+%neb
+  NEB_END_XYZFILE "fig4a_TS2_reactant_Mg.xyz"
+  NImages 8
+end
+
+%geom
+  MaxIter 800
+end
+
+* XYZFILE 0 1 fig4a_TS2_product_Mg.xyz
